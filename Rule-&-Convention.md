@@ -1,4 +1,4 @@
-## (1) Git commit message convention
+## (1) Git convention
 
 ## (2) Code convention
 
