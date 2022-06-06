@@ -1,5 +1,5 @@
-### (1) Git commit message convention
+## (1) Git commit message convention
 
-### (2) Code convention
+## (2) Code convention
 
-### (3) PR Rules
+## (3) PR Rules
